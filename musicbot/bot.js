@@ -3,7 +3,7 @@ const ytdl = require("ytdl-core");
 const ffmpeg = require("fluent-ffmpeg");
 const { unlinkSync } = require("fs");
 
-const bot = new Telegraf("7175764682:AAERbhQCcXxVGzLxv9tczPD6qq9af35oIqA");
+const bot = new Telegraf("?");
 
 // Cookies de YouTube (configuración global)
 const cookieString = `

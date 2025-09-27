@@ -3,7 +3,7 @@ const ytdl = require("ytdl-core");
 const ffmpeg = require("fluent-ffmpeg");
 const { createWriteStream, unlinkSync } = require("fs");
 
-const bot = new Telegraf("7175764682:AAERbhQCcXxVGzLxv9tczPD6qq9af35oIqA"); // Reemplaza con tu token
+const bot = new Telegraf("?"); // Reemplaza con tu token
 
 // Comando de inicio
 bot.start((ctx) => {

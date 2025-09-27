@@ -3,7 +3,7 @@ const { stream, video_info } = require("play-dl");
 const ffmpeg = require("fluent-ffmpeg");
 const { createWriteStream, unlinkSync } = require("fs");
 
-const bot = new Telegraf("7175764682:AAERbhQCcXxVGzLxv9tczPD6qq9af35oIqA");
+const bot = new Telegraf("?");
 
 bot.start((ctx) => {
     ctx.reply("¡Envía un enlace de YouTube!");

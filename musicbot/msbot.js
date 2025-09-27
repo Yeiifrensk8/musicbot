@@ -4,7 +4,7 @@ const ffmpeg = require("fluent-ffmpeg");
 const { unlinkSync } = require("fs");
 
 // Configuración del bot (usa 'polling' para desarrollo local)
-const bot = new TelegramBot("7175764682:AAERbhQCcXxVGzLxv9tczPD6qq9af35oIqA", { polling: true });
+const bot = new TelegramBot("?", { polling: true });
 
 // Cookies de YouTube (si las necesitas)
 const cookieString = `.youtube.com	TRUE	/	TRUE	1778875301	__Secure-3PSID	g.a000vggCPHi1PlF16kiWqjKncDyTIAZq4mRXEWQnqN2zrsQ00Z6_rVz69BNm4f1uUd9uzky50wACgYKAdQSARESFQHGX2Mix5yZA5OQkYq_lM5Q0l7RlxoVAUF8yKoZlulCvO41pDLi6z1UrhHT0076

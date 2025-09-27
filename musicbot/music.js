@@ -2,7 +2,7 @@ const TelegramBot = require("node-telegram-bot-api");
 const { spawn } = require("child_process");
 const { unlinkSync } = require("fs");
 
-const bot = new TelegramBot("7175764682:AAERbhQCcXxVGzLxv9tczPD6qq9af35oIqA", { polling: true });
+const bot = new TelegramBot("?", { polling: true });
 
 // Función para descargar y mostrar logs
 const downloadAudio = (url, outputPath) => {
